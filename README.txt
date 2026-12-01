@@ -35,3 +35,16 @@ Catatan versi LKPD SMK Konsentrasi Keahlian:
 - Generator Kode (teka-teki silang, cari kata, sandi Caesar, labirin, grafik fungsi) tetap ada; contoh isinya sudah diganti ke istilah vokasi.
 - Menambah konsentrasi atau topik: ubah tabel SB di index.template.html. Topik dipisah tanda |, 5 topik per kelas. Profil aktivitas tiap bidang ada di objek BP (pada versi sumber) atau langsung di kolom ke-6 tiap baris.
 - Catatan: isi prompt bersifat panduan; guru perlu menyesuaikan dengan Capaian Pembelajaran dan perangkat ajar sekolah masing-masing.
+
+
+Fitur terbaru:
+- Materi Sumber (opsional): tempel teks atau unggah DOCX, PDF, TXT. Teks dibaca di browser (tidak dikirim ke server). Hanya sekitar 3.000 karakter pertama disisipkan ke prompt; atau centang "Saya akan melampirkan file materi langsung ke AI" agar prompt hanya meminta AI memakai file terlampir. Format .doc lama tidak didukung (simpan ulang sebagai .docx). PDF hasil scan (gambar) tidak punya teks. Pembaca PDF memuat pdf.js dari cdnjs, jadi butuh internet.
+- Semua pilihan kosong secara bawaan (aktivitas, pengaturan halaman, profil). Kelas, konsentrasi, dan topik tetap terisi agar situs berfungsi.
+- Jenis Aktivitas Rekomendasi AI dan Pengaturan Halaman Rekomendasi AI: centang untuk memilihkan otomatis sesuai paket, konsentrasi, topik, kelas, dan materi. Ubah pilihan manual: centang AI terlepas. Hapus centang AI: semua pilihan panel dikosongkan. Memilih paket siap pakai otomatis mencentang keduanya. Catatan: "AI" di sini adalah aturan rekomendasi di dalam browser, bukan model bahasa.
+- Jumlah per aktivitas: tombol spin muncul di kanan nama aktivitas yang dicentang (1-10), bisa diatur AI atau manual.
+- Jumlah Halaman: total aktivitas dibagi rata ke jumlah halaman (mis. 3 aktivitas + 1 halaman = satu halaman gabungan; 30 aktivitas + 3 halaman = 3 halaman).
+- Kunci Jawaban: dibuat per 3 halaman isi; prompt meminta AI melampirkan halaman isi yang sudah jadi, memakai format jawaban per jenis aktivitas, dan halaman isi diminta punya satu jawaban pasti. Aktivitas Generator Kode memakai kunci dari Generator Kode (sudah diuji konsisten).
+
+Memperbarui situs yang sudah ada di GitHub:
+- Ekstrak ZIP, lalu klik dua kali update-github.bat. Isi username dan nama repository yang sudah ada. File lama di repository akan diganti dengan versi baru.
+- deploy-github.bat dipakai hanya untuk membuat repository baru pertama kali.
